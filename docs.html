@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التوثيق — حاسبة السلم المعدني: القوائم والعزم والترخيم والتكلفة · Eng Amer Karim</title>
+<meta name="description" content="توثيق حاسبة السلم المعدني: عدد القوائم والقائمة الفعلية والدرجات، الطول الأفقي والمائل والزاوية وقاعدة الراحة 2r+g، الحمل على العارضة وعزم الانحناء والمقطع المطلوب، الإجهاد والاستغلال والترخيم L/360، ووزن الحديد والدهان والتكلفة، مع مثال محلول والمصادر وحدود الاستخدام والاختبارات.">
+<meta name="author" content="Eng Amer Karim">
+<meta property="og:title" content="التوثيق — حاسبة السلم المعدني">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Sallam/docs.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0b1220;--card:#101b2d;--line:#1e2f47;--ink:#e9f0fb;--mut:#96a7c2;--gold:#ffd08a;--mint:#8ff0b8;--blue:#9fc7ff}
+body{margin:0;background:radial-gradient(1000px 520px at 85% -10%,#132340 0%,var(--bg) 60%);color:var(--ink);
+ font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.85}
+.wrap{max-width:940px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;background:rgba(9,16,29,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+.hd{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.brand{font-weight:800}
+.back{margin-inline-start:auto;color:#cfe0ff;text-decoration:none;background:#16233a;border:1px solid var(--line);
+ border-radius:999px;padding:6px 13px;font-size:.88rem}
+.back:hover{border-color:#33507d}
+h1{font-size:1.9rem;line-height:1.4;margin:26px 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+h2{font-size:1.22rem;margin:34px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:18px 0 4px;color:#cfe0ff}
+p{color:#c8d6ea}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+ul,ol{color:#c8d6ea;padding-inline-start:22px}
+li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:10px 0}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid #1a2942;vertical-align:top}
+th{background:#0d1930;color:#b9c9e4;font-size:.84rem}
+tr:last-child td{border-bottom:none}
+code{background:#0b1626;border:1px solid #1d2f49;border-radius:6px;padding:1px 6px;font-size:.9em;color:#cfe6ff;direction:ltr;unicode-bidi:isolate}
+.eq{background:#0b1626;border:1px solid #1d2f49;border-inline-start:3px solid var(--blue);border-radius:10px;
+ padding:9px 12px;margin:8px 0;direction:ltr;text-align:left;font-family:"Consolas","Courier New",monospace;
+ font-size:.92rem;color:#d8ecff;overflow-x:auto}
+.eq b{color:var(--gold)}
+.note{background:#0b1a2c;border:1px solid #1e3350;border-inline-start:3px solid var(--mint);border-radius:10px;padding:11px 14px;color:#c8d8ef;font-size:.92rem}
+.warn{background:#241a0d;border-color:#5a3f1c;border-inline-start-color:#ffb86b;color:#ffd9a8}
+.num{direction:ltr;display:inline-block}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:20px 0 34px;color:var(--mut);font-size:.88rem}
+footer a{color:#a9c4ea;text-decoration:none;margin-inline-end:12px}
+footer a:hover{color:#e8f0ff}
+@media(max-width:600px){h1{font-size:1.45rem}.eq{font-size:.84rem}}
+</style>
+
+<body>
+<header>
+  <div class="wrap hd"><div class="brand">Eng Amer Karim</div><a class="back" href="index.html">← رجوع للحاسبة</a></div>
+</header>
+<div class="wrap">
+<h1>توثيق حاسبة السلم المعدني</h1>
+<p class="sub">كل رقم من عدد القوائم لحد العزم والترخيم ووزن الحديد والتكلفة مكتوب هنا بمعادلته ومصدره.</p>
+
+<h2>الفكرة في سطرين</h2>
+<div class="card">
+<p>ارتفاع الدور والقائمة والنائمة بيحددوا عدد الدرجات وطول السلم وزاويته وراحة الصعود. الحمل على السلم بيتوزّع على عارضتين، وكل عارضة بتشتغل ككمرة بسيطة على الطول المائل.</p>
+<p>من الحمل والطول بنطلع العزم، ومنه المقطع المطلوب والإجهاد الفعلي والترخيم — والحاسبة بتطلع كمان وزن الحديد والدهان والتكلفة.</p>
+</div>
+
+<h2>١. الرموز والوحدات</h2>
+<div class="card"><table>
+<thead><tr><th>الرمز</th><th>المعنى</th><th>الوحدة</th></tr></thead><tbody>
+<tr><td><code>H</code></td><td>ارتفاع الدور (بين أرضيتين)</td><td>م</td></tr>
+<tr><td><code>r</code></td><td>ارتفاع القائمة</td><td>م</td></tr>
+<tr><td><code>g</code></td><td>عمق النائمة</td><td>م</td></tr>
+<tr><td><code>w</code></td><td>عرض السلم</td><td>م</td></tr>
+<tr><td><code>n</code></td><td>عدد القوائم</td><td>—</td></tr>
+<tr><td><code>LL · DL</code></td><td>الحمل الحي والتشطيبات</td><td>ك.نيوتن/م²</td></tr>
+<tr><td><code>t<sub>p</sub></code></td><td>سماكة صاج الدرجات</td><td>مم</td></tr>
+<tr><td><code>q</code></td><td>الحمل الموزّع على العارضة</td><td>ك.نيوتن/م</td></tr>
+<tr><td><code>L</code></td><td>الطول المائل للعارضة</td><td>م</td></tr>
+<tr><td><code>M</code></td><td>أقصى عزم انحناء</td><td>ك.نيوتن·م</td></tr>
+<tr><td><code>Z · I</code></td><td>مقطع العارضة وعزم قصورها</td><td>سم³ · سم⁴</td></tr>
+<tr><td><code>f<sub>y</sub></code></td><td>إجهاد خضوع الحديد</td><td>م.باسكال</td></tr>
+<tr><td><code>δ</code></td><td>الترخيم في منتصف البحر</td><td>مم</td></tr>
+<tr><td><code>E</code></td><td>معامل مرونة الصلب = ٢١٠٬٠٠٠</td><td>م.باسكال</td></tr>
+</tbody></table></div>
+
+<h2>٢. المعادلات خطوة بخطوة</h2>
+
+<h3>الخطوة ١ — عدد القوائم والقائمة الفعلية</h3>
+<div class="eq">n = ⌈ H / r ⌉ &nbsp;، &nbsp; r_فعلي = H / n &nbsp;، &nbsp; عدد الدرجات = n − 1</div>
+<p>بنجبر عدد القوائم لأعلى رقم صحيح عشان السلم يوصل بالظبط لأرضية الدور، والقائمة الفعلية بتيجي من القسمة على العدد الجديد. آخر قائمة هي أرضية الدور الجديد، فمش بتتحسب درجة.</p>
+
+<h3>الخطوة ٢ — الأطوال والزاوية</h3>
+<div class="eq">الطول الأفقي = (n − 1) × g<br>L = √(الأفقي² + H²)<br>الزاوية = arctan(H ÷ الأفقي)</div>
+
+<h3>الخطوة ٣ — راحة الصعود</h3>
+<div class="eq">2 · r_فعلي + g = 0.60 … 0.64 m</div>
+<p>قاعدة تصميم متعارف عليها: الناتج في المدى ده بيدي سلم مريح. أقل = صعود متعب، أكبر = سلم طويل مش مريح.</p>
+
+<h3>الخطوة ٤ — الحمل على العارضة</h3>
+<div class="eq">وزن الصاج (ك.نيوتن/م²) = t<sub>p</sub> × 7.85 × 9.81 ÷ 1000<br>q = (LL + DL + وزن الصاج) × (w ÷ 2) + وزن المقطع</div>
+<p>كل عارضة بتاخد نصف عرض السلم. وزن المقطع (كجم/م) بيتحوّل لك.نيوتن/م بالقسمة على ١٠١٫٩ (× ٩٫٨١ ÷ ١٠٠٠).</p>
+
+<h3>الخطوة ٥ — العزم والمقطع المطلوب</h3>
+<div class="eq">M = q · L² ÷ 8<br>إجهاد الأمان = 0.6 · f<sub>y</sub><br>Z_مطلوب = M × 10⁶ ÷ إجهاد الأمان ÷ 1000 &nbsp;(سم³)</div>
+<p>عارضة بسيطة الارتكاز على الطول المائل. نسبة ٠٫٦ من إجهاد الخضوع هي نسبة الإجهاد المسموح المتداولة في تصميم المنشآت المعدنية بحمل الخدمة.</p>
+
+<h3>الخطوة ٦ — الإجهاد والاستغلال</h3>
+<div class="eq">الإجهاد الفعلي = M × 10⁶ ÷ (Z × 1000) &nbsp;(MPa)<br>الاستغلال = الإجهاد الفعلي ÷ إجهاد الأمان × 100</div>
+
+<h3>الخطوة ٧ — الترخيم</h3>
+<div class="eq">δ = 5 · q · L⁴ ÷ (384 · E · I)<br>الحد المسموح = L ÷ 360</div>
+<p>بـ q بالنيوتن لكل مم و L بالمم و I بالمم⁴ و E = ٢١٠٬٠٠٠ م.باسكال. الحد L/360 حد متعارف عليه للكمرات اللي بيتحس فيها الترخيم زي السلالم.</p>
+
+<h3>الخطوة ٨ — الكميات والتكلفة</h3>
+<div class="eq">وزن العارضتين = 2 · L · وزن المقطع<br>وزن الدرجات = (n − 1) · w · g · t<sub>p</sub> · 7.85<br>مساحة الدهان = 2 · L · 0.7 &nbsp;، &nbsp; لترات الدهان = المساحة × الأوجه ÷ 10<br>التكلفة = الحديد × (سعر الكيلو + المصنعية) + لترات الدهان × سعر اللتر</div>
+<p>٠٫٧ م هو متوسط محيط مقطع العارضة لكل متر طول، و١٠ م²/لتر تغطية تقديرية للدهان في وجه واحد.</p>
+
+<h2>٣. مثال محلول بالأرقام</h2>
+<div class="card">
+<p>ارتفاع دور ٣ م · قائمة ١٧٥ مم · نائمة ٢٨٠ مم · عرض ١ م · حمل حي ٣ ك.نيوتن/م² · تشطيبات ٠٫٥ · صاج ٦ مم · مقطع UPN ٢٠٠ (Z ١٩١ سم³ · I ١٩١٠ سم⁴ · ٢٥٫٣ كجم/م) · خضوع ٢٤٠ م.باسكال · وجهين دهان · حديد ٤٥ جنيه/كجم · مصنعية ٨ · دهان ٩٠ جنيه/لتر.</p>
+<table>
+<thead><tr><th>البند</th><th>الحساب</th><th>النتيجة</th></tr></thead><tbody>
+<tr><td>عدد القوائم</td><td>⌈3 ÷ 0.175⌉</td><td><b><span class="num">18</span></b></td></tr>
+<tr><td>القائمة الفعلية</td><td>3 ÷ 18</td><td><span class="num">0.1667 m</span></td></tr>
+<tr><td>عدد الدرجات</td><td>18 − 1</td><td><span class="num">17</span></td></tr>
+<tr><td>الطول الأفقي</td><td>17 × 0.28</td><td><span class="num">4.76 m</span></td></tr>
+<tr><td>الطول المائل</td><td>√(4.76² + 3²)</td><td><b><span class="num">5.627 m</span></b></td></tr>
+<tr><td>الزاوية</td><td>arctan(3 ÷ 4.76)</td><td><span class="num">32.2°</span></td></tr>
+<tr><td>2r+g</td><td>2×0.1667 + 0.28</td><td><b><span class="num">0.613 m</span></b> (داخل 0.60–0.64)</td></tr>
+<tr><td>وزن الصاج</td><td>6 × 7.85 × 9.81 ÷ 1000</td><td><span class="num">0.462 kN/m²</span></td></tr>
+<tr><td>الحمل على العارضة</td><td>(3 + 0.5 + 0.462) × 0.5 + 0.248</td><td><b><span class="num">2.229 kN/m</span></b></td></tr>
+<tr><td>أقصى عزم</td><td>2.229 × 5.627² ÷ 8</td><td><b><span class="num">8.82 kN·m</span></b></td></tr>
+<tr><td>إجهاد الأمان</td><td>0.6 × 240</td><td><span class="num">144 MPa</span></td></tr>
+<tr><td>المقطع المطلوب</td><td>8.82 × 10⁶ ÷ 144</td><td><b><span class="num">61.3 cm³</span></b></td></tr>
+<tr><td>الإجهاد الفعلي</td><td>8.82 × 10⁶ ÷ 191,000</td><td><b><span class="num">46.2 MPa</span></b> (32٪ من المسموح)</td></tr>
+<tr><td>الترخيم</td><td>5 × 2.229 × 5627⁴ ÷ (384 × 210000 × 1.91×10⁷)</td><td><b><span class="num">7.25 mm</span></b></td></tr>
+<tr><td>حد الترخيم</td><td>5627 ÷ 360</td><td><span class="num">15.63 mm</span></td></tr>
+<tr><td>وزن العارضتين</td><td>2 × 5.627 × 25.3</td><td><span class="num">284.7 kg</span></td></tr>
+<tr><td>وزن الدرجات</td><td>17 × 1 × 0.28 × 6 × 7.85</td><td><span class="num">224.2 kg</span></td></tr>
+<tr><td>إجمالي الحديد</td><td>284.7 + 224.2</td><td><b><span class="num">508.9 kg</span></b></td></tr>
+<tr><td>لترات الدهان</td><td>2 × 5.627 × 0.7 × 2 ÷ 10</td><td><span class="num">1.58 L</span></td></tr>
+<tr><td>التكلفة</td><td>508.9×(45+8) + 1.58×90</td><td><b><span class="num">27,113 EGP</span></b></td></tr>
+</tbody></table>
+<p>الأرقام دي هي نفسها اللي بتطلع في الحاسبة بنفس المدخلات.</p>
+</div>
+
+<h2>٤. المصادر</h2>
+<div class="card">
+<ul>
+<li><b>M = qL²/8 و δ = 5qL⁴/384EI</b> — علاقات كمرة بسيطة الارتكاز بحمل موزّع منتظم، من مقاومة المواد؛ مذكورة في أي مرجع تحليل إنشائي.</li>
+<li><b>الإجهاد المسموح ≈ ٠٫٦ × إجهاد الخضوع</b> — نسبة متداولة في تصميم المنشآت المعدنية بحمل الخدمة (ASD). الأكواد الحديثة بتستخدم تصميم بالمقاومة بمعاملات، والنتيجة هنا تقريبية للحصر والمراجعة.</li>
+<li><b>حد الترخيم L/360</b> — حد متعارف عليه للكمرات اللي بيتحس فيها الترخيم. بعض المراجع بتشترط L/300 أو ٢٠ مم أيهما أقل للسلالم.</li>
+<li><b>قاعدة 2r+g = ٠٫٦٠–٠٫٦٤ م</b> — قاعدة راحة صعود متعارف عليها في تصميم السلالم. القيم المتداولة ٦٠–٦٣ سم حسب المرجع.</li>
+<li><b>أحمال السلالم</b> — ٣ ك.نيوتن/م² سكني و٤–٥ للسلالم العامة/الهروب: <b>قيم إرشادية متداولة</b>، والكود المطبق عندك هو المرجع.</li>
+<li><b>مقاطع العارضة</b> (Z · I · وزن المتر) — <b>قيم كتالوج متداولة للمقاطع الأوروبية (UPN · IPE) ومربع مجوف</b>، تقريبية للاستخدام السريع. راجع كتالوج المُصنّع للمقطع اللي هتشتري، أو اكتب Z و I من الكتالوج في الخانات.</li>
+<li><b>كثافة الصلب ٧٨٥٠ كجم/م³ و E = ٢١٠٬٠٠٠ م.باسكال</b> — قيم قياسية للصلب الإنشائي.</li>
+<li><b>تغطية الدهان ١٠ م²/لتر ومحيط المقطع ٠٫٧ م/م</b> — <b>تقديرية</b>؛ التغطية الحقيقية حسب نوع الدهان وعدد الأوجه وسماكة الفيلم.</li>
+</ul>
+<div class="note">سياسة المصادر: العلاقات الأساسية مذكورة، والقيم التقديرية مكتوب جنبها «تقديرية»، ومفيش رقم بند أو صفحة مخترع.</div>
+</div>
+
+<h2>٥. حدود الاستخدام</h2>
+<div class="card">
+<ul>
+<li>دي حاسبة <b>حصر ومراجعة سريعة</b> لسلم معدني بسيط — مش تصميم إنشائي.</li>
+<li>مفيش تصميم وصلات: لحامات، مسامير، أنكور، ارتكاز على البسطة أو القايمة، ولا تفاصيل تثبيت العارضة في الأرضية.</li>
+<li>العارضة محسوبة كمرة بسيطة على الطول المائل. السلالم اللي ليها بسطة وسط أو ارتكاز مستمر بتحتاج تحليل مختلف (والحساب هنا محافظ شوية).</li>
+<li>مفيش تحقق من الالتواء الجانبي (lateral torsional buckling) ولا من القص ولا من الانبعاج المحلي — مهم للمقاطع الرفيعة والبحور الطويلة.</li>
+<li>مفيش أحمال أفقية (اهتزاز، صدم، رياح على سلم خارجي) ولا أحمال زلازل.</li>
+<li>مفيش حساب درجات كابولي منفصلة (لو الدرجة نفسها مش مسنودة على العارضتين) ولا سماكة صاج كافية للصدم.</li>
+<li>مفيش صدأ ولا حماية حريق ولا جلفنة — التكلفة حديد ومصنعية ودهان بس.</li>
+<li>مفيش هبوط ولا تفاعل مع البلاطة أو الكمرة اللي السلم راكب عليها.</li>
+</ul>
+</div>
+
+<h2>٦. حدود الإدخال</h2>
+<div class="card"><table>
+<thead><tr><th>المدخل</th><th>المدى</th><th>لو خرجت عن المدى</th></tr></thead><tbody>
+<tr><td>ارتفاع الدور</td><td><span class="num">2.4 – 4.5 m</span></td><td>بيتقص على أقرب ٥ سم</td></tr>
+<tr><td>ارتفاع القائمة</td><td><span class="num">0.150 – 0.200 m</span></td><td>بيتقص على أقرب ٥ مم</td></tr>
+<tr><td>عمق النائمة</td><td><span class="num">0.240 – 0.320 m</span></td><td>بيتقص على أقرب ٥ مم</td></tr>
+<tr><td>عرض السلم</td><td><span class="num">0.80 – 1.60 m</span></td><td>بيتقص على أقرب ٥ سم</td></tr>
+<tr><td>الحمل الحي</td><td><span class="num">2 – 5 kN/m²</span></td><td>بيتقص على أقرب ٠٫٥، ومن ٤ تحذير</td></tr>
+<tr><td>التشطيبات</td><td><span class="num">0 – 2 kN/m²</span></td><td>بيتقص على أقرب ٠٫١</td></tr>
+<tr><td>سماكة الصاج</td><td><span class="num">3 – 10 mm</span></td><td>بتتقص على أقرب ٠٫٥ مم</td></tr>
+<tr><td>مقطع العارضة Z</td><td><span class="num">20 – 400 cm³</span></td><td>بيتقص على أقرب ٠٫١</td></tr>
+<tr><td>عزم القصور I</td><td><span class="num">100 – 8,000 cm⁴</span></td><td>بيتقص على عدد صحيح</td></tr>
+<tr><td>وزن المقطع</td><td><span class="num">5 – 40 kg/m</span></td><td>بيتقص على أقرب ٠٫١</td></tr>
+<tr><td>إجهاد الخضوع</td><td><span class="num">235 – 355 MPa</span></td><td>بيتقص على أقرب ٥</td></tr>
+<tr><td>أوجه الدهان</td><td><span class="num">1 – 3</span></td><td>بتتقص على عدد صحيح</td></tr>
+<tr><td>الأسعار</td><td>حديد <span class="num">20–120</span> · مصنعية <span class="num">2–30</span> · دهان <span class="num">40–300</span></td><td>بتتقص على أقرب حد</td></tr>
+<tr><td>خانة فاضية أو نص</td><td>—</td><td>بترجع للحد الأدنى بدل NaN، وملاحظة بتقول كده</td></tr>
+</tbody></table>
+<p>مفيش حالة بتطلّع NaN: ارتفاع القائمة بحد أدنى ١٥ سم فعدد القوائم محدود وموجب، وعرض السلم بحد أدنى ٠٫٨ م، ومقطع العارضة بحد أدنى ٢٠ سم³ فالقسمة على Z آمنة.</p></div>
+
+<h2>٧. الاختبارات المتطرفة</h2>
+<div class="card">
+<p>حالة التقييم: <b>مش آمن</b> لو الإجهاد أو الترخيم تعدّى المسموح، و<b>الراحة خارج الحد</b> لو 2r+g بره ٠٫٦٠–٠٫٦٤، و<b>على الحد</b> لو الاستغلال فوق ٩٠٪ أو الترخيم فوق ٩٠٪ من المسموح.</p>
+<table>
+<thead><tr><th>الحالة</th><th>المدخلات</th><th>النتيجة</th></tr></thead><tbody>
+<tr><td>أقصى حمل + أضعف مقطع</td><td>ارتفاع ٤٫٥ م · قائمة ١٥٠ مم · نائمة ٢٤٠ مم · عرض ٠٫٨ م · حمل حي ٥ · صاج ١٠ مم · مقطع ٢٠ سم³</td><td>٣٠ قائمة · زاوية ٣٢٫٩° · عزم ٢٧٫١١ ك.ن·م · إجهاد ١٣٥٥ م.ب (٩٦١٪) · ترخيم ٩٢٣٫٧ مم → <b>مش آمن</b></td></tr>
+<tr><td>أصغر سلم + أقوى مقطع</td><td>ارتفاع ٢٫٤ م · قائمة ٢٠٠ مم · نائمة ٣٢٠ مم · عرض ١٫٦ م · حمل ٢ · مقطع ٤٠٠ سم³</td><td>١٢ قائمة · 2r+g ٠٫٧٢ م · إجهاد ١٢٫٣ م.ب · ترخيم ٠٫٦ مم → <b>الراحة خارج الحد</b> (السلم قصير أوي)</td></tr>
+<tr><td>قيم فوق الحد</td><td>كل الخانات ٩٩٩</td><td>بتتقص على الحدود العليا: ٢٣ قائمة · إجهاد ١٤٤٫٢ م.ب · ترخيم ٢٥ مم > ٢٣٫٢ → <b>مش آمن</b> من غير NaN</td></tr>
+<tr><td>خانات فاضية</td><td>كل الخانات فاضية</td><td>بترجع للحد الأدنى · ١٦ قائمة · صفر NaN · ملاحظة بتقول إن القيم اتظبطت</td></tr>
+<tr><td>قيم سالبة ونصوص</td><td>−٣ · «abc» · «؟»</td><td>بترجع للحد الأدنى · صفر NaN</td></tr>
+<tr><td>الحالات الجاهزة الأربعة</td><td>٣ م · ١٫٦ م · ٣٫٦ م (بمقطع UPN ٢٤٠) · ٢٫٤ م</td><td>كلها <b>آمن</b> و2r+g داخل المدى</td></tr>
+</tbody></table></div>
+
+<h2>٨. ملاحظة على الأرقام</h2>
+<div class="card"><p>كل رقم في الصفحة متاح للقراءة برمجياً من <code>window.__sallam.values</code> بعد أي تعديل. لو راجعت رقم ولقيته مختلف، القياس هو المرجع.</p></div>
+
+<div class="foot">Eng Amer Karim — حاسبة السلم المعدني · <a href="index.html">الحاسبة</a></div>
+</div>
+</body>
+</html>
